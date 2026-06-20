@@ -1,0 +1,41 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'helvetica neue';
+}
+html,
+body{
+  height:100%;
+  width:100%;
+
+}
+.child{
+  padding:10px;
+  display:flex;
+  
+}
+.parent{
+  width:200px;
+  border:2px solide white;
+  background-color:pink;
+  border-radius:10px;
+  margin:30px;
+  padding:20px;
+  text-align:center;
+  .parent h1{
+    margin:2px,0;
+  } 
+  .child img{
+    height:110px;
+    width:110px;
+    border-radius:50px;
+    text-align:center;
+    margin:0 auto;
+  }
+}
+.parent button {
+  padding:5px;
+  border-radius:3px;
+  background-color:lightblue;
+}
