@@ -13,6 +13,7 @@ body{
 .child{
   padding:10px;
   display:flex;
+  gap:10px;
   
 }
 .parent{
@@ -25,12 +26,13 @@ body{
   text-align:center;
   .parent h1{
     margin:2px,0;
+    
   } 
   .child img{
-    height:110px;
-    width:110px;
+    height:50px;
+    width:50px;
     border-radius:50px;
-    text-align:center;
+    
     margin:0 auto;
   }
 }
@@ -38,4 +40,12 @@ body{
   padding:5px;
   border-radius:3px;
   background-color:lightblue;
+}
+.id{ 
+  
+  background-color:lightgreen;
+  padding:3px;
+  border-radius:2px;
+  margin:10px 30px;
+  border:1px solid black;
 }
